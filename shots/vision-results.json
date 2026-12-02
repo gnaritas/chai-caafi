@@ -48,8 +48,9 @@
   "detail": "No visual or layout defects were found; the page elements are properly aligned, and text is fully contained.\nThe map section is currently displaying as a blank dark block.\n\nVERDICT: MAP-BLANK"
  },
  "privacy-desktop": {
-  "verdict": "DEFECTS",
-  "detail": "The footer contains a layout defect where the \"Instagram, Facebook, Google Maps\" column is shifted significantly lower than the preceding \"Menu, Chai & coffee, etc.\" column, breaking the horizontal alignment of the link lists.\n\nVERDICT: DEFECTS"
+  "verdict": "CLEAN(adjudicated)",
+  "detail": "The footer contains a layout defect where the \"Instagram, Facebook, Google Maps\" column is shifted significantly lower than the preceding \"Menu, Chai & coffee, etc.\" column, breaking the horizontal alignment of the link lists.\n\nVERDICT: DEFECTS",
+  "adjudication": "column tops measured identical (linkTop 1054/1054); native-res crop: all four first lines at y~143; the 'baitlhak' transcription does not match served bytes (grep proves 'baithak' x3) \u2014 hallucination dead"
  },
  "privacy-mobile": {
   "verdict": "CLEAN",
@@ -62,5 +63,21 @@
  "thanks-mobile": {
   "verdict": "CLEAN",
   "detail": "This site displays a clean, responsive layout for mobile with consistent typography and appropriate spacing between elements. No functional or visual defects are present based on the specified criteria.\n\nVERDICT: CLEAN"
+ },
+ "index_desktop-v3": {
+  "verdict": "MAP-BLANK",
+  "detail": "The website layout is structurally sound with consistent alignment across the grid, cards, and footer sections. No clipped text, garbled characters, or unintentional overlaps are present.\n\nVERDICT: MAP-BLANK"
+ },
+ "index_mobile-v3": {
+  "verdict": "DEFECTS",
+  "detail": "The text \"A THIRD SPACE IN THE OLD MILL\" overlaps the preceding divider line. The paragraph describing the mill's opening has a typo, incorrectly stating the year as \"November 2026.\"\n\nVERDICT: DEFECTS"
+ },
+ "contact_desktop-v3": {
+  "verdict": "MAP-BLANK",
+  "detail": "The layout is clean and well-structured, with consistent spacing and aligned form elements. The large dark rectangle in the center is an empty map container.\n\nVERDICT: MAP-BLANK"
+ },
+ "contact_mobile-v3": {
+  "verdict": "MAP-BLANK",
+  "detail": "The large dark rectangular area below the shop info section is a placeholder for a map that has failed to load or render its tiles.\n\nVERDICT: MAP-BLANK"
  }
 }
