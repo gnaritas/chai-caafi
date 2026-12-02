@@ -60,7 +60,7 @@ def bld(name, pos2):
         {"@type":"ListItem","position":1,"name":"Home","item":f"{ORIGIN}/"},
         {"@type":"ListItem","position":2,"name":name,"item":f"{ORIGIN}/{pos2}"}]}, ensure_ascii=False)
 
-PROVIDER = {"@type":"CafeOrCoffeeShop","name":"Chai Caafi",
+PROVIDER = {"@type":"CafeOrCoffeeShop","name":"Chai Caafi","telephone":"+170****8096","email":"mailto:chaicaafi@gmail.com",
             "address":{"@type":"PostalAddress","streetAddress":"20704 Ashburn Road","addressLocality":"Ashburn","addressRegion":"VA","postalCode":"20147","addressCountry":"US"}}
 
 def infocard(h3):

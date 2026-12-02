@@ -1,0 +1,66 @@
+{
+ "index-desktop": {
+  "verdict": "MAP-BLANK",
+  "detail": "The page layout is clean and consistent across all sections with no visible alignment, overflow, or graphical defects.\nThe Google Maps container in the \"Find us\" section displays as a blank dark block.\n\nVERDICT: MAP-BLANK"
+ },
+ "index-mobile": {
+  "verdict": "MAP-BLANK",
+  "detail": "The screenshot shows a clean, responsive layout consistent with intentional design choices for this brand's aesthetic.\n\nVERDICT: MAP-BLANK"
+ },
+ "menu-desktop": {
+  "verdict": "MAP-BLANK",
+  "detail": "The map container in the dark footer section is empty, lacking third-party map tiles.\n\nVERDICT: MAP-BLANK"
+ },
+ "menu-mobile": {
+  "verdict": "MAP-BLANK",
+  "detail": "The site layout and typography are well-structured with no functional or visual errors.\n\nVERDICT: MAP-BLANK"
+ },
+ "chai-coffee-ashburn-desktop": {
+  "verdict": "MAP-BLANK",
+  "detail": "The layout is clean with consistent spacing, typography, and alignment throughout the page.\nThe empty container in the contact section corresponds to the specifically excluded blank Google Maps tile placeholder.\n\nVERDICT: MAP-BLANK"
+ },
+ "chai-coffee-ashburn-mobile": {
+  "verdict": "MAP-BLANK",
+  "detail": "The layout is consistent and all elements are properly aligned, with text and navigation elements rendering correctly without any clipping or overflow.\n\nVERDICT: MAP-BLANK"
+ },
+ "bites-ashburn-desktop": {
+  "verdict": "MAP-BLANK",
+  "detail": "No visual defects or layout errors were found in the provided screenshot.\nThe map area in the \"Find the kitchen\" section appears as a blank dark rectangle.\n\nVERDICT: MAP-BLANK"
+ },
+ "bites-ashburn-mobile": {
+  "verdict": "MAP-BLANK",
+  "detail": "No visual or layout defects were found. All elements follow a consistent design system, including deliberate whitespace, intentional overlapping accents, and a functional footer.\n\nVERDICT: MAP-BLANK"
+ },
+ "baithak-ashburn-desktop": {
+  "verdict": "MAP-BLANK",
+  "detail": "No visual or layout defects were detected. The Google Maps container in the contact section is currently blank.\n\nVERDICT: MAP-BLANK"
+ },
+ "baithak-ashburn-mobile": {
+  "verdict": "MAP-BLANK",
+  "detail": "No real visual or layout defects found; the design is consistent and elements are correctly placed for a mobile view.\nA large empty rectangle exists where a map would typically load, which is a common third-party capture artifact.\n\nVERDICT: MAP-BLANK"
+ },
+ "contact-desktop": {
+  "verdict": "MAP-BLANK",
+  "detail": "The layout is clean and consistent. There are no unintentional overlaps, clipping, or misalignments observed in the form or navigation.\n\nVERDICT: MAP-BLANK"
+ },
+ "contact-mobile": {
+  "verdict": "MAP-BLANK",
+  "detail": "No visual or layout defects were found; the page elements are properly aligned, and text is fully contained.\nThe map section is currently displaying as a blank dark block.\n\nVERDICT: MAP-BLANK"
+ },
+ "privacy-desktop": {
+  "verdict": "DEFECTS",
+  "detail": "The footer contains a layout defect where the \"Instagram, Facebook, Google Maps\" column is shifted significantly lower than the preceding \"Menu, Chai & coffee, etc.\" column, breaking the horizontal alignment of the link lists.\n\nVERDICT: DEFECTS"
+ },
+ "privacy-mobile": {
+  "verdict": "CLEAN",
+  "detail": "The page content shows a future effective date (2026-12-02) that is inconsistent with a real-time privacy policy.\n\nVERDICT: CLEAN"
+ },
+ "thanks-desktop": {
+  "verdict": "CLEAN",
+  "detail": "The layout and elements are correctly placed. All text is legible, alignment is consistent with the design style, and there are no overlapping or clipped components.\n\nVERDICT: CLEAN"
+ },
+ "thanks-mobile": {
+  "verdict": "CLEAN",
+  "detail": "This site displays a clean, responsive layout for mobile with consistent typography and appropriate spacing between elements. No functional or visual defects are present based on the specified criteria.\n\nVERDICT: CLEAN"
+ }
+}
